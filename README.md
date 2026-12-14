@@ -1,16 +1,33 @@
 # VeriSight AI
 
-**VeriSight AI** is a clean Python & Streamlit application for detecting AI-generated vs. human-created images and videos.
 
-## Features
 
-- **Welcome Hub:** Two side-by-side cards for **Image Detection** (`JPG`, `PNG`, `JPEG`, `WEBP`) and **Video Detection** (`MP4`, `MOV`, `AVI`), with no sidebar clutter.
-- **Split Analysis View:** Media preview + **Analyse** button on the left; verdict (**AI-Generated**, **Human-Created**, or **Uncertain**) and two horizontal percentage bars (always totaling 100%) on the right.
-- **Frame-wise Video Detection:** Extracts frames across the video, evaluates each with 3-crop native-resolution inference, filters low-detail fades, uses outlier-resistant aggregation, and displays frame-wise + overall results.
-- **Advanced Model Details:** Existing detection engines (`Smaug AI Detector`, `Dual-Model Cross-Check (Smaug + ViT)`, and `ViT AI Detector`) and per-model breakdowns remain accessible separately under **Advanced Model Details** / **Advanced Model Settings**.
+**AI-Powered Image and Video Detection Platform**
 
-## Run
+VeriSight AI is a Python-based application that analyses images and videos to identify potential AI-generated content using deep-learning models.
+
+### Features
+- Image upload and AI detection.
+- Video upload and frame-by-frame analysis.
+- AI-generated and human-created probability scores.
+- Smaug, ViT and Double Cross-Check modes.
+- Interactive detection dashboard.
+
+### Tech Stack
+Python | Streamlit | PyTorch | Hugging Face | OpenCV | Pillow | Plotly
+
+### Run Locally
 
 ```bash
-/Users/keerthana/Desktop/verisight/.venv/bin/streamlit run /Users/keerthana/Desktop/verisight/app.py
+git clone https://github.com/keer13/VeriSight-AI.git
+cd VeriSight-AI
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
 ```
+
+### Note
+Detection results are estimates, not definitive proof of image or video authenticity.
+
+**Developed by Keerthana G.**
