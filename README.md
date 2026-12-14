@@ -1,10 +1,11 @@
 # VeriSight AI
 
 
-
 **AI-Powered Image and Video Detection Platform**
 
 VeriSight AI is a Python-based application that analyses images and videos to identify potential AI-generated content using deep-learning models.
+
+Deployed link - https://keer13-verisight-ai-app-xxqe1o.streamlit.app 
 
 ### Features
 - Image upload and AI detection.
